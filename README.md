@@ -4,7 +4,7 @@ Juego 2D de excavar, construir y craftear en mundos generados con semilla. Aquí
 
 ## Jugar en Windows
 
-1. Descarga `Hondonada-Instalador.exe` de la [última versión publicada](https://github.com/mandokill06-ops/hondonada-descargas/releases) (Windows de 64 bits).
+1. Descarga [Hondonada-Instalador.exe](https://github.com/mandokill06-ops/hondonada-descargas/raw/main/Hondonada-Instalador.exe) (Windows de 64 bits).
 2. Ábrelo. Windows avisará de que no conoce el programa: pulsa «Más información» y luego «Ejecutar de todas formas».
 3. El launcher se abre solo y mantiene el juego al día.
 
