@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "launcher": "1.0.0",
+  "versions": [
+    {
+      "version": "0.9.0",
+      "date": "2026-12-28",
+      "notes": [
+        "Launcher para PC, con actualizaciones y vuelta a versiones anteriores.",
+        "En Opciones puedes guardar una copia de tus partidas y cargarla en otro aparato."
+      ],
+      "file": "juego/hondonada-0.9.0.pkg",
+      "size": 1447325,
+      "sha256": "84e3bc90f329e2e4cf53dcfc2bab984a19069ebd9aca0448956fb19934194a9b"
+    }
+  ]
+}
