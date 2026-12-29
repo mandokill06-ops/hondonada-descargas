@@ -3,6 +3,21 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.16.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Más de cincuenta muebles y adornos nuevos, que se hacen en la mesa de carpintero.",
+        "Camas: duermes, la noche pasa deprisa y, si te apagas, vuelves a tu cama.",
+        "Sillas, sofás y bañera donde sentarse, lámparas que se encienden y se apagan, y un gramófono con tres discos.",
+        "Una brocha para cambiar de color los muebles y elegir qué se ve en cada cuadro.",
+        "Cuantas más cosas distintas tenga un cuarto, más acogedor: te curas antes dentro y los vecinos te hacen descuento.",
+        "Armario para cambiarte de ropa sin salir de la partida, librería con libros que se leen y expositores para colgar tus armas."
+      ],
+      "file": "juego/hondonada-0.16.0.pkg",
+      "size": 2937153,
+      "sha256": "de6c6aacaca06d2f053592832c75c9fe4cadea216484ebfbc58f9e88f5d3900d"
+    },
+    {
       "version": "0.15.0",
       "date": "2026-12-29",
       "notes": [
