@@ -3,6 +3,20 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.11.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Don Cuerda, el segundo jefe: un relojero mecánico que pelea al ritmo del tictac. Se le llama en el Oxidal con una llave de cuerda.",
+        "Gancho para trepar: con la tecla F, o con su botón en el móvil.",
+        "16 accesorios: anillos, botas, amuletos y un reloj que te salva una vez.",
+        "Cuatro armas nuevas, una por clase, y un reloj que adelanta las horas.",
+        "Los toques muy cortos en los botones del móvil ya no se pierden."
+      ],
+      "file": "juego/hondonada-0.11.0.pkg",
+      "size": 1673704,
+      "sha256": "0ac7eddf7b860251a5e54cbc9de9b49750067f95c7549298189a4e7112ec68f9"
+    },
+    {
       "version": "0.10.0",
       "date": "2026-12-29",
       "notes": [
