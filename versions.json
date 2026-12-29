@@ -3,6 +3,22 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.18.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Islas del cielo: trozos de roca que flotan por encima de todo, con árboles de globos, lagos, cuevas, arcones y una casa de correos. También salen en los mundos que ya tenías.",
+        "Se sube por el aire de los respiraderos, que están en la superficie. Salta encima de uno y te lleva arriba.",
+        "Celestina, un metal nuevo por encima del solario: herramientas, armas y armadura para las cuatro clases.",
+        "Cuatro criaturas nuevas: el nubarrón, el cometín, el pezglobo y la borreguilla, que no hace daño a nadie.",
+        "Nana, la quinta jefa: una manta raya hecha de remiendos que arropa a las tormentas. Se la llama en las islas con un ovillo de trueno.",
+        "Cuatro armas de tormenta que sueltan rayos, dos silbatos y una vara nuevos, tres accesorios, un pez, un plato y un móvil que duerme a las criaturas de alrededor.",
+        "Tres temas de música nuevos: uno para las islas y dos para Nana."
+      ],
+      "file": "juego/hondonada-0.18.0.pkg",
+      "size": 18222384,
+      "sha256": "b9c5cb78c233606f522ad7314844e00e63a6614c29867c2d5dc0fa086faf0412"
+    },
+    {
       "version": "0.17.0",
       "date": "2026-12-29",
       "notes": [
