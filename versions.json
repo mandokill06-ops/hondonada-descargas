@@ -3,6 +3,20 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.12.0",
+      "date": "2026-12-29",
+      "notes": [
+        "La Molinera, la tercera jefa: una polilla enorme de vilanos que sopla vendavales. Se la llama en el Vilanar con un molinillo.",
+        "Planeador: baja flotando sin hacerte daño y sube con el aire de un fuelle.",
+        "Pueblo: rescata a tres vecinos, hazles una casa y se ponen a trabajar.",
+        "Un tendero que compra y vende, una herrera que mejora las armas y una cartógrafa que marca sitios. Se paga con botones, que sueltan las criaturas.",
+        "Cuatro armas de seda, una por clase, dos accesorios y farolillos de papel."
+      ],
+      "file": "juego/hondonada-0.12.0.pkg",
+      "size": 2172421,
+      "sha256": "68bd9c33da9574f9224a3d0916a233f0f42e56c93a26cb64ab180c9b9da4e788"
+    },
+    {
       "version": "0.11.0",
       "date": "2026-12-29",
       "notes": [
