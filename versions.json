@@ -3,6 +3,19 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.15.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Jugar con amigos por internet: hasta cuatro, cada uno en su aparato, mezclando móvil y PC. Uno invita desde la pausa y sale un código; los demás lo escriben en «Jugar con amigos».",
+        "Se construye, se explora y se pelea juntos. Los jefes tienen más vida cuantos más seáis, y cada uno se lleva su propio botín.",
+        "Se ve el nombre y la vida de cada amigo, y una flecha dice hacia dónde está cuando no sale en pantalla.",
+        "Tenéis que llevar todos la misma versión del juego."
+      ],
+      "file": "juego/hondonada-0.15.0.pkg",
+      "size": 2855697,
+      "sha256": "af5ba426801d088602c5970f6222dbd918521ddaf54a2af20fb9bffe94ffb954"
+    },
+    {
       "version": "0.14.0",
       "date": "2026-12-29",
       "notes": [
