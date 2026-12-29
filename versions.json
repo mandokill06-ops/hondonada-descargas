@@ -3,6 +3,18 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.10.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Tilo enseña a craftear por secciones, paso a paso y diciendo de dónde sale cada material.",
+        "Nueve estructuras nuevas: casa, templo, refugio de hielo, molino, palafito, torre del reloj, santuario, biblioteca y minas. Solo salen en mundos nuevos.",
+        "Vasijas y vagonetas que sueltan cosas al romperlas, y estanterías que puedes fabricar."
+      ],
+      "file": "juego/hondonada-0.10.0.pkg",
+      "size": 1484545,
+      "sha256": "a613b34893be40109db0f551f711f74ef36bd0e2da82a35e815bf67e875d39e2"
+    },
+    {
       "version": "0.9.0",
       "date": "2026-12-28",
       "notes": [
