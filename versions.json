@@ -3,6 +3,20 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.13.0",
+      "date": "2026-12-29",
+      "notes": [
+        "La Raíz Madre, la cuarta jefa: un árbol enorme que pelea con raíces, púas y vainas de veneno. Se la llama en el Marjal con una regadera de luna.",
+        "Veneno: se acumula con cada golpe y sigue quitando vida solo. A ti también te lo pueden pegar; se cura comiendo.",
+        "Cuatro armas de savia, una por clase, y dos accesorios.",
+        "Huerto: tres semillas que crecen en plantas que disparan, pinchan o curan.",
+        "El corazón de la Raíz Madre hace que tus plantas y árboles crezcan mucho más deprisa."
+      ],
+      "file": "juego/hondonada-0.13.0.pkg",
+      "size": 2714392,
+      "sha256": "578c19e9728a53ab41734a41263de55a86a000b6845abc137c9827cc31b4be50"
+    },
+    {
       "version": "0.12.0",
       "date": "2026-12-29",
       "notes": [
