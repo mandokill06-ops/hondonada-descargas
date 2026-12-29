@@ -3,6 +3,21 @@
   "launcher": "1.0.0",
   "versions": [
     {
+      "version": "0.14.0",
+      "date": "2026-12-29",
+      "notes": [
+        "Noches especiales: una de cada tres. Con la luna gorda hay calma y buena pesca; en la noche sin luna salen muchas más criaturas y todo suelta el doble.",
+        "Dos criaturas de la oscuridad: los tiznes, que se encogen con la luz, y la Luna falsa.",
+        "Pesca: tres cañas, cebo y diez peces según el sitio y la noche.",
+        "Cocina: un fogón y doce platos, cada uno con una ventaja distinta durante unos minutos.",
+        "Perola, la cuarta vecina: cocina el doble con lo mismo y hace un encargo al día.",
+        "Cuatro armas de hollín, una por clase, cuatro accesorios y dos velas para elegir la noche."
+      ],
+      "file": "juego/hondonada-0.14.0.pkg",
+      "size": 2808843,
+      "sha256": "7e118b2f322038b58dc3d6d0048ee5c70dc2636c94662ca49cc46c7da4d26bc1"
+    },
+    {
       "version": "0.13.0",
       "date": "2026-12-29",
       "notes": [
